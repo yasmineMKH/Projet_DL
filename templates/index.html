@@ -1,0 +1,61 @@
+<!-- <!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Crack Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Détection des fissures</h1>
+
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="sendImage()">Analyser</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Détection de fissures</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Détection de fissures</h1>
+
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="analyze()">Analyser</button>
+
+        <p id="resultText"></p>
+
+        <div class="images">
+            <div>
+                <h3>Image originale</h3>
+                <img id="originalImg">
+            </div>
+
+            <div>
+                <h3>Image + masque</h3>
+                <img id="overlayImg">
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
